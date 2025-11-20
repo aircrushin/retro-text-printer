@@ -1,0 +1,5 @@
+{
+  "name": "RetroText Beeper Station",
+  "description": "A retro-styled application combining 90s pager aesthetics with a mechanical typewriter experience. Features immersive retro sound effects, draggable message cards with typewriter animations, and a randomized retro phrase generator.",
+  "requestFramePermissions": []
+}
